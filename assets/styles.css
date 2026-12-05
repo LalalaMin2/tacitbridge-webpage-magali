@@ -1356,3 +1356,115 @@ h3 {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== 5 décembre 2026 : About (Practice et Research), lien research-based, boutons, Contact ===== */
+
+/* About : une seule colonne ; en-tête avec la photo à droite */
+@media (min-width: 761px) {
+  .about-inner { grid-template-columns: 1fr; }
+}
+.about-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "eye photo" "intro photo";
+  column-gap: 2rem;
+  align-items: start;
+}
+.about-head .eyebrow { grid-area: eye; }
+.about-head .about-portrait { grid-area: photo; justify-self: end; }
+.about-head .about-intro { grid-area: intro; }
+.about-copy p.about-intro { margin-top: 1.8rem; }
+
+/* About : largeur des textes et des encadrés */
+.about-copy > p,
+.about-copy .about-credentials,
+.about-copy h2.about-mid-title { max-width: 1000px; }
+
+/* About : accroche « What we know… » */
+.about-copy .line-above { margin-top: 1.6rem; margin-bottom: 0; }
+.about-copy h2.about-mid-title { margin-top: 1rem; }
+@media (min-width: 1101px) {
+  .about-band h2.about-mid-title { font-size: 2.1rem; }
+}
+@media (max-width: 1100px) and (min-width: 761px) {
+  .about-band h2.about-mid-title { font-size: 1.7rem; }
+}
+@media (max-width: 1100px) {
+  .about-intro br,
+  .about-mid-title br { display: none; }
+}
+
+/* About : petits titres Practice et Research */
+.about-copy p.about-subtitle {
+  margin-bottom: 0.4rem;
+  font-family: var(--body);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lightink);
+  opacity: 0.74;
+}
+
+/* About : encadrés resserrés, répartis sur la largeur du texte */
+.about-copy .about-credentials { margin-top: 0; }
+@media (min-width: 761px) {
+  .about-copy .about-credentials {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.85rem;
+  }
+  .about-copy .about-credentials div { flex: 0 0 240px; }
+}
+@media (max-width: 800px) and (min-width: 761px) {
+  .about-copy .about-credentials div { flex: 1 1 0; }
+}
+
+/* About : espace en bas du bandeau, égal à celui du haut */
+@media (min-width: 761px) {
+  .about-band .about-inner { padding-bottom: 7.2rem; }
+}
+
+/* About sur téléphone : photo entre le petit titre et la présentation */
+@media (max-width: 760px) {
+  .about-head {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: "eye" "photo" "intro";
+  }
+  .about-head .about-portrait { justify-self: start; margin-top: 0.4rem; }
+  .about-copy p.about-intro { margin-top: 1rem; }
+}
+
+/* Lien research-based (How it works) : soulignement fin terracotta, toujours visible */
+.inline-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--terracotta);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.inline-link:hover,
+.inline-link:focus-visible { text-decoration-thickness: 2px; }
+
+/* Ancre Research : ne pas passer sous le header fixe (grand écran) */
+@media (min-width: 1101px) {
+  #research { scroll-margin-top: 110px; }
+}
+
+/* Boutons Let's talk : minuscules, sans espacement */
+.cta-btn,
+.button-primary {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 1.05rem;
+}
+@media (min-width: 761px) {
+  .cta-btn { padding: 16px 28px; }
+}
+
+/* Contact : espace sous le bandeau About */
+@media (min-width: 761px) {
+  .closing-cta { padding-top: 4.2rem; }
+}
