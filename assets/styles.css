@@ -1468,3 +1468,10 @@ h3 {
 @media (min-width: 761px) {
   .closing-cta { padding-top: 4.2rem; }
 }
+
+
+/* About sur téléphone : même espace en haut et en bas du bandeau, comme autour (5 décembre 2026) */
+@media (max-width: 760px) {
+  .about-band { padding-top: 0; }
+  .about-band .about-inner { padding-top: 4rem; padding-bottom: 4rem; }
+}
