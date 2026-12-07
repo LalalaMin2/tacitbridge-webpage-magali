@@ -1496,3 +1496,8 @@ h3 {
   .about-copy .about-parts { column-gap: 4.5rem; }
   .about-part p:not(.about-subtitle) { line-height: 1.65; }
 }
+
+/* ===== 7 décembre 2026 : Hero, coupure après « path, » aussi sur téléphone ===== */
+@media (max-width: 760px) {
+  .hero .hero-definition br { display: inline; }
+}
