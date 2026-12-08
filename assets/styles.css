@@ -1501,3 +1501,8 @@ h3 {
 @media (max-width: 760px) {
   .hero .hero-definition br { display: inline; }
 }
+
+/* ===== 8 décembre 2026 : contraste (accessibilité), titre du hero et durées de How it works ; hauteur de la photo About ===== */
+.hero-intro { color: #ab5238; }
+.step-duration { opacity: 1; }
+.about-portrait img { height: auto; }
